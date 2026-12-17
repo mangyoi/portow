@@ -4,134 +4,19 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Toifur Rahman — Portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Caveat:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&family=Caveat:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="style.css">
-<style>
-/* ── Modal Overlay ── */
-.modal-overlay {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: rgba(0,0,0,0.75);
-  backdrop-filter: blur(6px);
-  z-index: 1000;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-}
-.modal-overlay.open {
-  display: flex;
-}
-
-/* ── Modal Box ── */
-.modal-box {
-  background: var(--card, #111);
-  border: 1px solid rgba(255,255,255,0.08);
-  border-radius: 16px;
-  max-width: 720px;
-  width: 100%;
-  max-height: 90vh;
-  overflow-y: auto;
-  padding: 32px;
-  position: relative;
-  animation: modal-in 0.25s ease;
-}
-@keyframes modal-in {
-  from { opacity:0; transform: translateY(20px) scale(0.97); }
-  to   { opacity:1; transform: translateY(0) scale(1); }
-}
-
-.modal-close {
-  position: absolute;
-  top: 16px; right: 20px;
-  background: none;
-  border: 1px solid rgba(255,255,255,0.15);
-  color: var(--fg, #fff);
-  border-radius: 8px;
-  width: 32px; height: 32px;
-  font-size: 1rem;
-  cursor: pointer;
-  display: flex; align-items: center; justify-content: center;
-  transition: background 0.2s;
-}
-.modal-close:hover { background: rgba(255,255,255,0.1); }
-
-.modal-title {
-  font-family: var(--display, 'Syne', sans-serif);
-  font-size: 1.4rem;
-  font-weight: 800;
-  margin-bottom: 6px;
-}
-.modal-sub {
-  font-size: 0.85rem;
-  color: var(--muted, #888);
-  margin-bottom: 24px;
-}
-
-/* ── Gallery Grid ── */
-.modal-gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-  gap: 16px;
-}
-.gallery-item {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-.gallery-item img {
-  width: 100%;
-  aspect-ratio: 9/19;
-  object-fit: cover;
-  border-radius: 10px;
-  border: 1px solid rgba(255,255,255,0.07);
-  background: rgba(255,255,255,0.04);
-}
-.gallery-caption {
-  font-size: 0.78rem;
-  color: var(--muted, #888);
-  text-align: center;
-  font-family: var(--hand, 'Caveat', cursive);
-  font-size: 0.92rem;
-}
-
-/* ── Proj card action row ── */
-.proj-actions {
-  display: flex;
-  gap: 8px;
-  margin-top: 14px;
-  flex-wrap: wrap;
-}
-.proj-link {
-  font-family: var(--hand, inherit);
-  font-size: 0.85rem;
-  padding: 5px 12px;
-  border-radius: 20px;
-  border: 1.5px solid var(--navy2, #232F72);
-  color: var(--navy2, #232F72);
-  text-decoration: none;
-  cursor: pointer;
-  background: none;
-  transition: background 0.2s, border-color 0.2s, color 0.2s;
-  display: inline-flex; align-items: center; gap: 4px;
-}
-.proj-link:hover {
-  background: var(--navy2, #232F72);
-  color: #fff;
-}
-.proj-link.hl {
-  background: var(--accent, #d4ff00);
-  color: #000;
-  border-color: transparent;
-  font-weight: 600;
-}
-.proj-link.hl:hover { opacity: 0.85; }
-</style>
 </head>
 <body>
-
+<div id="bar"></div>
+<div class="doodles" aria-hidden="true">
+  <span data-d="30" style="left:6%;top:18%">✦</span><span data-d="-20" style="left:88%;top:12%;animation-delay:-2s">✿</span>
+  <span data-d="45" style="left:92%;top:55%;animation-delay:-4s">●</span><span data-d="-35" style="left:3%;top:62%;animation-delay:-1s">~</span>
+  <span data-d="25" style="left:48%;top:88%;animation-delay:-3s">✦</span><span data-d="-40" style="left:70%;top:34%;animation-delay:-5s">☁</span>
+</div>
 
 <nav>
+<<<<<<< HEAD
   <span class="nav-logo">mannnn</span>
   <div class="nav-links">
     <a href="#about">about</a>
@@ -141,277 +26,200 @@
   <a href="#contact" class="nav-hire">
     hire me <img src="cat.png" alt="" class="nav-cat-png"/>
   </a>
+=======
+  <a href="#top" class="nav-logo">toifur.r</a>
+  <div class="nav-links"><a href="#about">about</a><a href="#exp">exp</a><a href="#work">work</a></div>
+  <a href="#contact" class="nav-hire">hire me <img src="cat.png" alt="" class="nav-cat-png" onerror="this.outerHTML='<span class=cat-emoji>🐱</span>'"/></a>
+>>>>>>> adbf9d6 (digidaw)
 </nav>
 
-
-<div class="hero">
-  <div class="hero-left">
-    <div class="hero-tag">IT System Analyst, Business Analyst & Developer · surabaya · open to work</div>
-    <h1 class="name">
-      M. Toifur
-      <span class="italic-part">Rahman.</span>
-    </h1>
-    <p class="hero-desc">I've always wanted to understand <em>why</em> a system is built, not just how to build it. I'm interested in a career as a System & Business Analyst—but I'm also open to getting hands-on with development.</p>
+<div class="hero" id="top">
+  <div>
+    <div class="hero-tag"><span id="type"></span></div>
+    <h1 class="name" id="name" title="klik aku!"><span class="l1" data-split>M. Toifur</span><span class="italic-part" data-split>Rahman.</span></h1>
+    <p class="hero-desc">I've always wanted to understand <em>why</em> a system is built, not just how to build it. I'm interested in a career as a System &amp; Business Analyst—but I'm also open to getting hands-on with development.</p>
     <div class="hero-btns">
       <a href="#work" class="btn-filled">view project →</a>
-      <a href="#contact" class="btn-outline">lets chat </a>
+      <a href="#contact" class="btn-outline">lets chat 💬</a>
     </div>
   </div>
   <div>
-    <div class="hero-card">
-      <div class="card-corner">GPA 3.46 ✓</div>
-      <div class="stat-row">
-        <div class="stat-label">degree</div>
-        <div class="stat-val">S.Kom — Information Systems<br>Telkom University Surabaya</div>
-      </div>
-      <div class="stat-row">
-        <div class="stat-label">stack utama</div>
-        <div class="stat-val">React Native · Laravel · Figma</div>
-      </div>
-      <div class="stat-row">
-        <div class="stat-label">minat karir</div>
-        <div class="stat-val">System Analyst · BA IT · Dev</div>
-      </div>
-      <div class="avail-pill">
-        <span class="dot"></span> open to opportunities
-      </div>
+    <div class="hero-card tilt-card" id="heroCard">
+      <div class="card-corner">GPA <span id="gpa">0.00</span> ✓</div>
+      <div class="stat-row"><div class="stat-label">degree</div><div class="stat-val">S.Kom — Information Systems<br>Telkom University Surabaya</div></div>
+      <div class="stat-row"><div class="stat-label">stack utama</div><div class="stat-val">React Native · Laravel · Figma</div></div>
+      <div class="stat-row"><div class="stat-label">minat karir</div><div class="stat-val">System Analyst · BA IT · Dev</div></div>
+      <div class="avail-pill"><span class="dot"></span> open to opportunities</div>
+      <span class="bubble" id="bubble">meow!</span>
+      <button class="mascot" id="mascot" aria-label="Sapa kucing"><img src="cat.png" alt="" onerror="this.outerHTML='🐱'"/></button>
     </div>
   </div>
 </div>
-
 <hr class="divider"/>
-
 
 <div class="sec-wrap" id="about">
-  <div class="sec-hdr reveal">
-    <span class="sec-hdr-num">01 —</span>
-    <span class="sec-hdr-title">About</span>
-    <span class="sec-hdr-deco"></span>
-  </div>
+  <div class="sec-hdr reveal"><span class="sec-hdr-emoji">👋</span><span class="sec-hdr-title">About</span><span class="sec-hdr-deco"></span></div>
   <div class="about-short reveal">
-    <p class="about-text">
-      I graduated from Telkom University in Surabaya. During my studies, I didn't just learn how to write code—
-      I was more interested in <strong>why</strong> systems are built and what real-world problems they're designed to solve.
-    </p>
+    <p class="about-text">I graduated from Telkom University in Surabaya. During my studies, I didn't just learn how to write code—I was more interested in <strong>why</strong> systems are built and what real-world problems they're designed to solve.</p>
     <div>
-      <div style="font-family:var(--hand);font-size:1rem;color:var(--muted);margin-bottom:10px">tools & skills ✏</div>
-      <div>
-        <span class="sticker">React Native</span>
-        <span class="sticker">Laravel</span>
-        <span class="sticker">Figma</span>
-        <span class="sticker">Tailwind CSS</span>
-        <span class="sticker">MySQL</span>
-        <span class="sticker">JavaScript</span>
-        <span class="sticker">UML Diagrams</span>
-        <span class="sticker">PHP</span>
-        <span class="sticker">Python</span>
-        <span class="sticker">Draw.io</span>
+      <div class="hint">tools &amp; skills ✏ (coba seret stikernya!)</div>
+      <div id="stickers">
+        <span class="sticker">React Native</span><span class="sticker">Laravel</span><span class="sticker">Figma</span><span class="sticker">Tailwind CSS</span><span class="sticker">MySQL</span><span class="sticker">JavaScript</span><span class="sticker">UML Diagrams</span><span class="sticker">PHP</span><span class="sticker">Python</span><span class="sticker">Draw.io</span>
       </div>
     </div>
   </div>
 </div>
-
 <hr class="divider"/>
-
 
 <div class="sec-wrap" id="exp">
-  <div class="sec-hdr reveal">
-    <span class="sec-hdr-num">02 —</span>
-    <span class="sec-hdr-title">Experience</span>
-    <span class="sec-hdr-deco"></span>
-  </div>
-  <div class="tl reveal">
-    <div class="tl-item">
-      <div class="tl-yr">2025</div>
-      <div class="tl-dot-wrap">
-        <div class="tl-dot"></div>
-        <div class="tl-line"></div>
-      </div>
-      <div class="tl-body">
-        <span class="tl-badge">freelance</span>
-        <div class="tl-role">System Analyst & Developer — SDN Cabbiya 2</div>
-        <p class="tl-desc">Build a school profile website and student admission system from scratch. Features include document upload, Excel export, an admin dashboard, and direct deployment via SSH to Hostinger.</p>
-      </div>
-    </div>
-    <div class="tl-item">
-      <div class="tl-yr">2025</div>
-      <div class="tl-dot-wrap">
-        <div class="tl-dot"></div>
-        <div class="tl-line"></div>
-      </div>
-      <div class="tl-body">
-        <span class="tl-badge">thesis</span>
-        <div class="tl-role">System Analyst & Developer — Aksara Gajang App</div>
-        <p class="tl-desc">A mobile app for learning the Maduranese alphabet for elementary school students—featuring quizzes, mini-games, and streak tracking. Tested directly with students. Copyright registered with the Indonesian Ministry of Law and Human Rights.</p>
-      </div>
-    </div>
-    <div class="tl-item">
-      <div class="tl-yr">2024</div>
-      <div class="tl-dot-wrap">
-        <div class="tl-dot"></div>
-      </div>
-      <div class="tl-body">
-        <span class="tl-badge">internship</span>
-        <div class="tl-role">Business Analyst & Programmer — Prakhya Tama Cakrawala</div>
-        <p class="tl-desc">Developed the company profile feature for the website using Laravel MVC. Contributed to the technical documentation and website system design.</p>
-      </div>
-    </div>
+  <div class="sec-hdr reveal"><span class="sec-hdr-emoji">🎒</span><span class="sec-hdr-title">Experience</span><span class="sec-hdr-deco"></span></div>
+  <div class="tl">
+    <div class="tl-item"><div class="tl-yr">2026</div><div class="tl-dot-wrap"><div class="tl-dot"></div><div class="tl-line"></div></div>
+      <div class="tl-body"><span class="tl-badge">contract · TAD</span><div class="tl-role">Project Monitoring &amp; Reporting Support — Bank Mandiri Regional VIII</div><p class="tl-desc">Supporting the Corporate Secretary Group in monitoring, follow-up, coordination, and reporting of corporate activity projects across regional units. Verifying accountability documents (SPK, BAST, supporting files) and keeping a progress tracker the team can read at a glance. Also built the weekly report and live dashboards from spreadsheet data, and took part in corporate events as committee member and vendor-coordinating PIC.</p></div></div>
+    <div class="tl-item"><div class="tl-yr">2025</div><div class="tl-dot-wrap"><div class="tl-dot"></div><div class="tl-line"></div></div>
+      <div class="tl-body"><span class="tl-badge">freelance</span><div class="tl-role">System Analyst &amp; Developer — SDN Cabbiya 2</div><p class="tl-desc">Build a school profile website and student admission system from scratch. Features include document upload, Excel export, an admin dashboard, and direct deployment via SSH to Hostinger.</p></div></div>
+    <div class="tl-item"><div class="tl-yr">2025</div><div class="tl-dot-wrap"><div class="tl-dot"></div><div class="tl-line"></div></div>
+      <div class="tl-body"><span class="tl-badge">thesis</span><div class="tl-role">System Analyst &amp; Developer — Aksara Gajang App</div><p class="tl-desc">A mobile app for learning the Maduranese alphabet for elementary school students—featuring quizzes, mini-games, and streak tracking. Tested directly with students. Copyright registered with the Indonesian Ministry of Law and Human Rights.</p></div></div>
+    <div class="tl-item"><div class="tl-yr">2024</div><div class="tl-dot-wrap"><div class="tl-dot"></div></div>
+      <div class="tl-body"><span class="tl-badge">internship</span><div class="tl-role">Business Analyst &amp; Programmer — Prakhya Tama Cakrawala</div><p class="tl-desc">Developed the company profile feature for the website using Laravel MVC. Contributed to the technical documentation and website system design.</p></div></div>
   </div>
 </div>
-
 <hr class="divider"/>
-
 
 <div class="sec-wrap" id="work">
-  <div class="sec-hdr reveal">
-    <span class="sec-hdr-num">03 —</span>
-    <span class="sec-hdr-title">Selected work</span>
-    <span class="sec-hdr-deco"></span>
-  </div>
-  <div class="proj-grid reveal">
-
-    <!-- Aksara Gajang — modal trigger -->
-    <div class="proj-card">
-      <div class="proj-type">✦ mobile app</div>
-      <div class="proj-name">Aksara Gajang</div>
+  <div class="sec-hdr reveal"><span class="sec-hdr-emoji">🎨</span><span class="sec-hdr-title">Selected work</span><span class="sec-hdr-deco"></span></div>
+  <div class="proj-grid">
+    <div class="proj-card tilt-card">
+      <div class="proj-type">✦ mobile app</div><div class="proj-name">Aksara Gajang</div>
       <p class="proj-desc">Learn the Madurese alphabet through quizzes and mini-games. Tested on elementary school students; officially copyrighted.</p>
-      <div class="proj-tags">
-        <span class="tag hl">React Native</span>
-        <span class="tag">Android SDK</span>
-        <span class="tag">Figma</span>
-        <span class="tag">SRS</span>
-        <span class="tag">PlantUML</span>
-        <span class="tag">Draw.io</span>
-        <span class="tag">GitHub</span>
-      </div>
-      <div class="proj-actions">
-        <button class="proj-link hl" onclick="openModal()">lihat screenshot ↗</button>
-         <a href="https://github.com/mangyoi/aksaragajang" class="proj-link" target="_blank" rel="noopener">repository ↗</a>
-      </div>
+      <div class="proj-tags"><span class="tag hl">React Native</span><span class="tag">Android SDK</span><span class="tag">Figma</span><span class="tag">SRS</span><span class="tag">PlantUML</span><span class="tag">Draw.io</span><span class="tag">GitHub</span></div>
+      <div class="proj-actions"><button class="proj-link hl" onclick="openModal()">lihat screenshot ↗</button><a href="https://github.com/mangyoi/aksaragajang" class="proj-link" target="_blank" rel="noopener">repository ↗</a></div>
     </div>
-
-    <!-- SDN Cabbiya 2 — live link -->
-    <div class="proj-card">
-      <div class="proj-type">✦ web</div>
-      <div class="proj-name">SDN Cabbiya 2</div>
+    <div class="proj-card tilt-card">
+      <div class="proj-type">✦ web</div><div class="proj-name">SDN Cabbiya 2</div>
       <p class="proj-desc">A full-stack PPDB system and school profile. Upload documents, export to Excel, hosted on Hostinger.</p>
-      <div class="proj-tags">
-        <span class="tag hl">Laravel</span>
-        <span class="tag">Tailwind</span>
-        <span class="tag">MySQL</span>
-        <span class="tag">PlantUML</span>
-        <span class="tag">Draw.io</span>
-        <span class="tag">PHP 8</span>
-        <span class="tag">Hostinger SSH</span>
-      </div>
-      <div class="proj-actions">
-        <a href="https://sdncabbiya2.id/" class="proj-link hl" target="_blank" rel="noopener">live site ↗</a>
-      </div>
+      <div class="proj-tags"><span class="tag hl">Laravel</span><span class="tag">Tailwind</span><span class="tag">MySQL</span><span class="tag">PlantUML</span><span class="tag">Draw.io</span><span class="tag">PHP 8</span><span class="tag">Hostinger SSH</span></div>
+      <div class="proj-actions"><a href="https://sdncabbiya2.id/" class="proj-link hl" target="_blank" rel="noopener">live site ↗</a></div>
     </div>
-
-    <!-- Prakhya — live link -->
-    <div class="proj-card">
-      <div class="proj-type">✦ web</div>
-      <div class="proj-name">Prakhya Tama Cakrawala</div>
+    <div class="proj-card tilt-card">
+      <div class="proj-type">✦ web</div><div class="proj-name">Prakhya Tama Cakrawala</div>
       <p class="proj-desc">Company profile website built during internship using Laravel MVC. Covers service pages, technical documentation, and system design contribution.</p>
-      <div class="proj-tags">
-        <span class="tag hl">Laravel</span>
-        <span class="tag">PHP</span>
-        <span class="tag">MySQL</span>
-        <span class="tag">Figma</span>
-        <span class="tag">GitHub</span>
-      </div>
-      <div class="proj-actions">
-        <a href="https://prakhya.id/" class="proj-link hl" target="_blank" rel="noopener">live site ↗</a>
-      </div>
+      <div class="proj-tags"><span class="tag hl">Laravel</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Figma</span><span class="tag">GitHub</span></div>
+      <div class="proj-actions"><a href="https://prakhya.id/" class="proj-link hl" target="_blank" rel="noopener">live site ↗</a></div>
     </div>
 
+    <div class="proj-card tilt-card">
+      <div class="proj-type">✦ dashboard · internal tool</div><div class="proj-name">Live Branch Monitoring Dashboard</div>
+      <p class="proj-desc">A web dashboard built on Google Apps Script that reads a Google Sheet in real time. Shows submission progress per area and per branch, so the team no longer needs to open the raw spreadsheet.</p>
+      <div class="proj-tags"><span class="tag hl">Apps Script</span><span class="tag">Google Sheets</span><span class="tag">HTML/CSS/JS</span><span class="tag">Live data</span></div>
+      <div class="proj-actions"><span class="proj-link">internal use · no public link</span></div>
+    </div>
+    <!-- DRAFT: sesuaikan deskripsi automation ini dengan yang sebenarnya kamu kerjakan -->
+    <div class="proj-card tilt-card">
+      <div class="proj-type">✦ automation</div><div class="proj-name">Reporting Workflow Automation</div>
+      <p class="proj-desc">Automating repetitive reporting and monitoring work so progress updates are consistent, faster to produce, and easier to review.</p>
+      <div class="proj-tags"><span class="tag hl">Automation</span><span class="tag">Google Sheets</span><span class="tag">Apps Script</span></div>
+    </div>
   </div>
 </div>
-
 <hr class="divider"/>
-
 
 <div class="sec-wrap" id="contact">
   <div class="contact-blob reveal">
     <div>
       <div class="contact-h">Any interesting<br><span>projects?</span></div>
       <p class="contact-sub">Open to discussing full-time roles, freelance work, or just chatting about IT careers. Feel free to reach out.</p>
-      <a href="mailto:fathinalthafunnisa@gmail.com" class="btn-filled" style="display:inline-flex">kirim email →</a>
+      <a href="mailto:fathinalthafunnisa@gmail.com" class="btn-filled">kirim email →</a>
     </div>
     <div class="c-links">
-      <a href="https://www.linkedin.com/in/m-toifur-rahman-350b9427a/" class="c-link" target="_blank">LinkedIn ↗</a>
-      <a href="mailto:fathinalthafunnisa@gmail.com" class="c-link">fathinalthafunnisa@gmail.com</a>
-      <a href="tel:+6285791444145" class="c-link">+62 857 9144 4145</a>
+      <a href="https://www.linkedin.com/in/m-toifur-rahman-350b9427a/" class="c-link" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="mailto:fathinalthafunnisa@gmail.com" class="c-link" data-copy="fathinalthafunnisa@gmail.com">fathinalthafunnisa@gmail.com</a>
+      <a href="tel:+6285791444145" class="c-link" data-copy="+62 857 9144 4145">+62 857 9144 4145</a>
     </div>
   </div>
 </div>
 
+<footer><span>© 2026 toifur.r</span><button id="toTop">balik ke atas ↑</button></footer>
+<div id="toast" role="status"></div>
 
-<footer>
-  <span>© 2026 toifur.r</span>
-</footer>
-
-
-
-<div class="modal-overlay" id="aksaraModal" onclick="handleOverlayClick(event)">
+<div class="modal-overlay" id="aksaraModal" onclick="if(event.target===this)closeModal()">
   <div class="modal-box">
-    <button class="modal-close" onclick="closeModal()">✕</button>
+    <button class="modal-close" onclick="closeModal()" aria-label="Tutup">✕</button>
     <div class="modal-title">Aksara Gajang</div>
     <div class="modal-sub">Mobile app · React Native · Android — screenshot preview</div>
     <div class="modal-gallery">
-
-      <!-- ─ Ganti src dengan path gambar kamu ─ -->
-      <div class="gallery-item">
-        <img src="assets/LoadingScreen.png" alt="Loading Screen"/>
-        <span class="gallery-caption">Loading Screen</span>
-      </div>
-      <div class="gallery-item">
-        <img src="assets/awal.png" alt="Home"/>
-        <span class="gallery-caption">Home </span>
-      </div>
-      <div class="gallery-item">
-        <img src="assets/quiz.png" alt="Quiz aksara"/>
-        <span class="gallery-caption">Quiz</span>
-      </div>
-      <div class="gallery-item">
-        <img src="assets/Game1.png" alt="Mini game"/>
-        <span class="gallery-caption">Mini Game</span>
-      </div>
-      <div class="gallery-item">
-        <img src="assets/Streak.png" alt="Streak tracking"/>
-        <span class="gallery-caption">Streak</span>
-      </div>
-      <!-- Tambah <div class="gallery-item"> lagi kalau ada lebih banyak gambar -->
-
+      <div class="gallery-item" style="--i:0"><img src="assets/LoadingScreen.png" alt="Loading Screen"/><span class="gallery-caption">Loading Screen</span></div>
+      <div class="gallery-item" style="--i:1"><img src="assets/awal.png" alt="Home"/><span class="gallery-caption">Home</span></div>
+      <div class="gallery-item" style="--i:2"><img src="assets/quiz.png" alt="Quiz aksara"/><span class="gallery-caption">Quiz</span></div>
+      <div class="gallery-item" style="--i:3"><img src="assets/Game1.png" alt="Mini game"/><span class="gallery-caption">Mini Game</span></div>
+      <div class="gallery-item" style="--i:4"><img src="assets/Streak.png" alt="Streak tracking"/><span class="gallery-caption">Streak</span></div>
     </div>
   </div>
 </div>
 
-
 <script>
-/* Intersection Observer — reveal on scroll */
-const io = new IntersectionObserver(entries => {
-  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('on') })
-}, { threshold: 0.08 })
-document.querySelectorAll('.reveal').forEach(el => io.observe(el))
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const fine=matchMedia('(pointer:fine)').matches,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
-/* Modal */
-function openModal() {
-  document.getElementById('aksaraModal').classList.add('open')
-  document.body.style.overflow = 'hidden'
-}
-function closeModal() {
-  document.getElementById('aksaraModal').classList.remove('open')
-  document.body.style.overflow = ''
-}
-// Klik di luar modal box → tutup
-function handleOverlayClick(e) {
-  if (e.target === document.getElementById('aksaraModal')) closeModal()
-}
-// ESC → tutup
-document.addEventListener('keydown', e => { if(e.key === 'Escape') closeModal() })
+/* huruf nama jatuh satu-satu */
+$$('[data-split]').forEach((el,k)=>{const t=el.textContent;el.textContent='';el.setAttribute('aria-label',t);
+[...t].forEach((c,i)=>{const s=document.createElement('span');s.className='ch';s.setAttribute('aria-hidden','true');s.textContent=c===' '?'\u00a0':c;s.style.animationDelay=(k*400+i*70)+'ms';el.appendChild(s)})});
+
+/* confetti */
+function burst(x,y,n=14){if(calm)return;const E=['✦','★','●','♥','✿','▲'],C=['#FF8FA3','#FFD23F','#7BE0B5','#232F72','#FF9F68'];
+for(let i=0;i<n;i++){const s=document.createElement('span');s.className='confetti';s.textContent=E[i%E.length];s.style.color=C[i%C.length];document.body.appendChild(s);
+const a=Math.random()*Math.PI*2,d=60+Math.random()*90;
+s.animate([{transform:`translate(${x}px,${y}px) scale(.3)`,opacity:1},{transform:`translate(${x+Math.cos(a)*d}px,${y+Math.sin(a)*d-40}px) rotate(${Math.random()*540}deg) scale(1.2)`,opacity:1,offset:.5},{transform:`translate(${x+Math.cos(a)*d*1.2}px,${y+Math.sin(a)*d+90}px) rotate(720deg) scale(.4)`,opacity:0}],{duration:900+Math.random()*400,easing:'ease-out'}).onfinish=()=>s.remove()}}
+$('#name').addEventListener('click',e=>burst(e.clientX,e.clientY,22));
+$$('.btn-filled,.btn-outline,.proj-link,.nav-hire').forEach(b=>b.addEventListener('click',e=>burst(e.clientX,e.clientY,8)));
+
+/* typewriter */
+const roles=['IT System Analyst','Business Analyst','Developer','surabaya · open to work'],ty=$('#type');let ri=0,ci=0,del=false;
+function tick(){const w=roles[ri];ty.textContent=w.slice(0,ci);
+if(calm){ty.textContent=roles.join(' · ');return}
+if(!del&&ci===w.length){del=true;return setTimeout(tick,1400)}
+if(del&&ci===0){del=false;ri=(ri+1)%roles.length}
+ci+=del?-1:1;setTimeout(tick,del?35:70)}tick();
+
+/* GPA count-up */
+(()=>{const el=$('#gpa');if(calm){el.textContent='3.46';return}let t0;const f=t=>{t0??=t;const p=Math.min((t-t0)/1400,1);el.textContent=(3.46*(1-Math.pow(1-p,3))).toFixed(2);if(p<1)requestAnimationFrame(f)};setTimeout(()=>requestAnimationFrame(f),900)})();
+
+/* tilt 3D */
+if(fine&&!calm)$$('.tilt-card').forEach(c=>{
+c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+c.classList.remove('leave');c.style.setProperty('--ry',x*14+'deg');c.style.setProperty('--rx',-y*14+'deg')});
+c.addEventListener('pointerleave',()=>{c.classList.add('leave');c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')})});
+
+/* mascot */
+const lines=['meow!','hire dia dong 🐟','sistemnya rapi nih','purrr~','udah scroll sampai mana?','ngopi dulu yuk ☕'];let li=0,bt;
+$('#mascot').addEventListener('click',e=>{const b=$('#bubble');b.textContent=lines[li++%lines.length];b.classList.add('show');clearTimeout(bt);bt=setTimeout(()=>b.classList.remove('show'),2200);burst(e.clientX,e.clientY,10)});
+
+/* stikers: stagger + draggable */
+$$('.sticker').forEach((s,i)=>{s.style.setProperty('--i',i);let sx,sy,ox=0,oy=0;
+s.addEventListener('pointerdown',e=>{s.setPointerCapture(e.pointerId);sx=e.clientX-ox;sy=e.clientY-oy;s.classList.add('drag')});
+s.addEventListener('pointermove',e=>{if(!s.classList.contains('drag'))return;ox=e.clientX-sx;oy=e.clientY-sy;s.style.translate=`${ox}px ${oy}px`});
+s.addEventListener('pointerup',e=>{s.classList.remove('drag');ox=oy=0;s.style.transition='translate .6s cubic-bezier(.34,1.56,.64,1)';s.style.translate='0 0';burst(e.clientX,e.clientY,6)})});
+
+/* reveal on scroll + nav aktif */
+$$('.tl-item,.proj-card').forEach((el,i)=>{el.classList.add('reveal');el.style.setProperty('--d',(i%3*120)+'ms')});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+$$('.reveal').forEach(el=>io.observe(el));
+const links=$$('.nav-links a'),so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+$$('#about,#exp,#work').forEach(s=>so.observe(s));
+
+/* progress bar, parallax doodle, to top */
+addEventListener('scroll',()=>{$('#bar').style.width=(scrollY/(document.documentElement.scrollHeight-innerHeight)*100)+'%'},{passive:true});
+if(fine&&!calm)addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;$$('.doodles span').forEach(s=>{s.style.marginLeft=x*s.dataset.d+'px';s.style.marginTop=y*s.dataset.d+'px'})});
+$('#toTop').onclick=()=>scrollTo({top:0});
+
+/* toast + salin kontak */
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('show'),1800)}
+$$('[data-copy]').forEach(a=>a.addEventListener('click',e=>{if(!navigator.clipboard)return;e.preventDefault();navigator.clipboard.writeText(a.dataset.copy).then(()=>{toast('disalin! ✓');burst(e.clientX,e.clientY,8)})}));
+
+/* modal */
+function openModal(){$('#aksaraModal').classList.add('open');document.body.style.overflow='hidden'}
+function closeModal(){$('#aksaraModal').classList.remove('open');document.body.style.overflow=''}
+addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
 </script>
-
 </body>
 </html>
